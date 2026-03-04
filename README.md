@@ -1,33 +1,23 @@
 # Simulations & Tools
 
-Java applications covering probability simulations, recursive algorithms, and everyday utility tools.
+Collection of Java programs from school -- probability simulations, some recursive algorithm practice, and a few utility apps.
 
-## Projects
+## What's in here
 
-### Coin Flip Simulator
-Monte Carlo simulation that flips a coin N times and tracks the longest streak of heads or tails. Uses `Random` for generation and reports frequency distributions.
+**Coin Flip Simulator** -- Flips a coin N times and tracks the longest streak of heads/tails. Basic Monte Carlo stuff.
 
-### Dice Statistics
-Rolls two dice thousands of times and tabulates the frequency of each possible sum (2-12). Compares simulated results against theoretical probabilities.
+**Dice Statistics** -- Rolls two dice a bunch of times and compares the frequency of each sum (2-12) against what you'd expect theoretically.
 
-### Recursive Methods
-A set of recursive algorithm implementations including factorial, Fibonacci, palindrome checking, and other classic recursion problems.
+**Recursive Methods** -- Implementations of the classics -- factorial, fibonacci, palindrome checker, etc. Good practice for wrapping your head around recursion.
 
-### Unit Converter
-Three conversion tools:
-- **Inches to Feet** - uses integer division and modulus
-- **Grams to Pounds** - divides by 453.592
-- **Milligram Converter** - combines kg, g, and mg inputs into total milligrams
+**Unit Converter** -- Three converters: inches to feet, grams to pounds, and a milligram converter that combines kg/g/mg into total milligrams.
 
-### Salary Calculator
-Reads employee pay data from a file and calculates gross pay, deductions, and net pay. Handles different pay structures (hourly vs. salary).
+**Salary Calculator** -- Reads employee pay data from a file and calculates gross pay, deductions, and net pay. Handles both hourly and salaried employees.
 
-### Name Processor
-Parses and manipulates name strings - extracting first/last names, reformatting, and building formatted output from raw input.
+**Name Processor** -- Parses name strings, extracts first/last names, reformats them. String manipulation practice basically.
 
-### Lake Lazy Days
-Resort management application that handles bookings and cabin assignments for a lakeside resort.
+**Lake Lazy Days** -- Resort management app that handles bookings and cabin assignments. This was a fun one.
 
-## Built With
-- Java (compiled with javac)
-- IntelliJ IDEA
+## Built with
+
+Java, compiled with javac. Wrote everything in IntelliJ.
